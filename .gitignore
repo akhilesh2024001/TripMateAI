@@ -1,7 +1,25 @@
-﻿.env
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 .streamlit/secrets.toml
-.git_link_backup/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Virtual environments
 .venv/
 venv/
+env/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
